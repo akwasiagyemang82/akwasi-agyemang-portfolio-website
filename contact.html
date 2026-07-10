@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact · Akwasi Agyemang</title>
+<meta name="description" content="Get in touch with Akwasi Agyemang for IT, networking, data, and educational technology work.">
+<link rel="icon" href="images/logo.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <nav class="nav container">
+    <a class="brand" href="index.html">
+      <img src="images/logo.jpeg" alt="Akwasi Agyemang logo">
+      <span>Akwasi Agyemang<span class="brand-sub">IT &amp; Education</span></span>
+    </a>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html" aria-current="page">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="theme-toggle" aria-label="Toggle dark mode">☾</button>
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+  <section class="page-hero container">
+    <span class="eyebrow">REC-004 · Get In Touch</span>
+    <h1>Contact</h1>
+    <p>Have a project, a vacancy, or a question? Reach out on WhatsApp for the fastest response, or send a message below.</p>
+  </section>
+
+  <section class="section container">
+    <div class="contact-grid">
+
+      <!-- CONTACT INFO -->
+      <div class="reveal">
+        <div class="contact-info-card">
+          <div class="circle-portrait-wrap">
+            <div class="circle-portrait circle-portrait-sm">
+              <img src="images/roger.png" alt="Portrait of Akwasi Agyemang">
+            </div>
+          </div>
+          <span class="eyebrow">Direct Lines</span>
+          <h2 class="section-title" style="font-size:1.4rem; margin-bottom:18px;">Contact details</h2>
+
+          <div class="contact-line">
+            <span class="ico">TEL</span>
+            <a href="tel:+233241105088">+233 24 110 5088</a>
+          </div>
+          <div class="contact-line">
+            <span class="ico">WA</span>
+            <a href="https://wa.me/233241105088" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          </div>
+          <div class="contact-line">
+            <span class="ico">MAIL</span>
+            <a href="mailto:akwasiagyemang82@gmail.com">akwasiagyemang82@gmail.com</a>
+          </div>
+          <div class="contact-line">
+            <span class="ico">LOC</span>
+            <span>Kumasi, Ashanti Region, Ghana</span>
+          </div>
+          <div class="contact-line">
+            <span class="ico">IN</span>
+            <a href="https://www.linkedin.com/in/akwasi-agyemang" target="_blank" rel="noopener">LinkedIn Profile</a>
+          </div>
+          <div class="contact-line">
+            <span class="ico">FB</span>
+            <a href="https://www.facebook.com/share/192wtnESXd/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook Profile</a>
+          </div>
+
+          <a class="btn btn-whatsapp" style="margin-top:22px; width:100%; justify-content:center;" href="https://wa.me/233241105088" target="_blank" rel="noopener">Message on WhatsApp</a>
+        </div>
+
+        <div style="margin-top:32px;">
+          <span class="eyebrow">Referees</span>
+          <ul class="timeline" style="border-left:none; padding-left:0; margin-top:14px;">
+            <li style="padding-bottom:14px; border-bottom:1px solid var(--rule); margin-bottom:14px;">
+              <strong>Mrs. Akua Konadu Kankam</strong><br>
+              <span style="color:var(--ink-soft); font-size:0.9rem;">Assistant Headmistress, Parkoso Community SHS · +233 24 456 1393</span>
+            </li>
+            <li>
+              <strong>Lydia Pieterson</strong><br>
+              <span style="color:var(--ink-soft); font-size:0.9rem;">Tutor, St. Bernadette's R/C Model School · +233 24 266 4672</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- CONTACT FORM -->
+      <div class="reveal">
+        <span class="eyebrow">Send A Message</span>
+        <h2 class="section-title" style="font-size:1.4rem; margin-bottom:18px;">Write to Akwasi</h2>
+
+        <form id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
+          <input type="hidden" name="form-name" value="contact">
+          <p class="hp-field">
+            <label>Don't fill this out if you're human: <input name="bot-field"></label>
+          </p>
+
+          <div class="form-group">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+            <div class="form-error"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            <div class="form-error"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
+            <div class="form-error"></div>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell me a bit about your project or question..." required></textarea>
+            <div class="form-error"></div>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">Akwasi Agyemang</div>
+        <p class="footer-tagline">IT professional and educator based in Kumasi, Ghana, working across networking, data, and digital learning.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="https://wa.me/233241105088" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="mailto:akwasiagyemang82@gmail.com">Email</a></li>
+          <li><a href="https://www.linkedin.com/in/akwasi-agyemang" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://www.facebook.com/share/192wtnESXd/?mibextid=wwXIfr" target="_blank" rel="noopener">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Akwasi Agyemang. All rights reserved.</span>    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
